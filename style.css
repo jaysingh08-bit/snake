@@ -1,0 +1,70 @@
+body {
+  background-color: #1a1a1a;
+  color: #00ff41;
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+.stats {
+  width: 400px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+.game-container {
+  position: relative;
+}
+canvas {
+  background-color: #000;
+  border: 4px solid #00ff41;
+}
+#overlay,
+#pauseOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 400px;
+  height: 400px;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+#pauseOverlay {
+  background: rgba(0, 0, 0, 0.5);
+  border: 4px solid transparent;
+}
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: #00ff41;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: bold;
+}
+button:hover {
+  background: #ffd700;
+}
+.hidden {
+  display: none !important;
+}
+#powerUpText {
+  color: #ffd700;
+  font-weight: bold;
+  height: 20px;
+  margin-bottom: 5px;
+}

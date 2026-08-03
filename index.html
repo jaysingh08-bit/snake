@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, liinitial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <div id="powerUpText"></div>
+    <div class="stats">
+        <div>SCORE: <span id="score">0</span></div>
+        <div>HIGH: <span id="highScore">0</span></div>
+    </div>
+
+    <div class="game-container">
+        <div id="overlay">
+            <h2 id="statusTitle">SNAKE PRO</h2>
+            <div class="menu-buttons">
+                <button onclick="startGame(8)">EASY</button>
+                <button onclick="startGame(4)">MEDIUM</button>
+                <button onclick="startGame(2)">HARD</button>
+            </div>
+            <p style="font-size: 0.8rem; margin-top: 15px;">SPACE to PAUSE</p>
+        </div>
+
+        <div id="pauseOverlay" class="hidden">
+            <h1>PAUSED</h1>
+            <p>Press SPACE to Resume</p>
+        </div>
+        
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+    </div>
+<script src="script.js"></script>
+
+</body>
+</html>
